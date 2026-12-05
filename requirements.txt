@@ -1,0 +1,9 @@
+streamlit>=1.40.0
+groq
+requests
+python-dotenv
+gTTS
+pymupdf
+scikit-learn
+numpy
+tzdata
