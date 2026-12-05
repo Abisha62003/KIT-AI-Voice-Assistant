@@ -6,8 +6,8 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-BASE_URL = os.getenv("COLLEGE_API_URL", "").rstrip("/")
-API_KEY = os.getenv("COLLEGE_API_KEY")
+BASE_URL = os.getenv("COLLEGE_API_URL", "").strip().rstrip("/")
+API_KEY = os.getenv("COLLEGE_API_KEY", "").strip()
 
 
 # Common API Request
